@@ -49,6 +49,20 @@
     }, { passive: true });
   }
 
+  /* floating case-studies button: shows after the hero, hides over the contact section */
+  var floatCs = document.getElementById("float-cs");
+  var contact = document.getElementById("contact");
+  if (floatCs) {
+    var onFloat = function () {
+      var pastHero = window.scrollY > window.innerHeight * 0.6;
+      var atContact = contact && contact.getBoundingClientRect().top < window.innerHeight - 80;
+      floatCs.classList.toggle("show", pastHero && !atContact);
+    };
+    window.addEventListener("scroll", onFloat, { passive: true });
+    window.addEventListener("resize", onFloat);
+    onFloat();
+  }
+
   /* ── bilingual toggle (EN ⇄ 繁體中文) ── */
   var langBtn = document.getElementById("lang-toggle");
   var current = "en";
