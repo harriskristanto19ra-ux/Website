@@ -238,8 +238,6 @@ section{padding:clamp(84px,11vw,150px) 0}
   border-top:1px solid var(--line);
 }
 .proj:last-child{border-bottom:1px solid var(--line)}
-.proj-alt{direction:rtl}
-.proj-alt>*{direction:ltr}
 .proj-no{
   font-size:12px;font-weight:700;letter-spacing:.3em;color:var(--tan);
   display:block;margin-bottom:14px;
@@ -288,32 +286,6 @@ section{padding:clamp(84px,11vw,150px) 0}
 }
 .rv.in .mock-chart .b{animation-play-state:running}
 @keyframes grow{from{height:6%}}
-
-/* gauge mock */
-.gauge{
-  background:var(--ink);border-radius:18px;
-  padding:clamp(34px,4vw,56px);
-  display:flex;flex-direction:column;align-items:center;gap:26px;
-  box-shadow:0 24px 60px -28px rgba(23,20,16,.4);
-  transform:rotate(1.2deg);transition:transform .5s var(--ease);
-}
-.proj:hover .gauge{transform:rotate(0deg)}
-.gauge-ring{
-  width:clamp(120px,14vw,170px);aspect-ratio:1;border-radius:50%;
-  border:2px solid var(--tan);
-  display:grid;place-items:center;position:relative;
-  color:var(--cream);font-family:var(--serif);font-style:italic;
-  font-size:clamp(24px,3vw,34px);
-}
-.gauge-ring::after{
-  content:"";position:absolute;inset:-12px;border-radius:50%;
-  border:1px dashed rgba(230,223,210,.35);
-  animation:spin 14s linear infinite;
-}
-@keyframes spin{to{transform:rotate(360deg)}}
-.gauge-lines{width:100%;max-width:280px;display:flex;flex-direction:column;gap:10px}
-.gauge-lines i{height:6px;border-radius:3px;background:rgba(230,223,210,.3)}
-.gauge-lines i.s{width:62%;background:rgba(185,138,99,.65)}
 
 /* ═══════════ MANIFESTO ═══════════ */
 .manifesto{background:var(--bg)}
@@ -472,7 +444,7 @@ section{padding:clamp(84px,11vw,150px) 0}
   .manifesto-grid{grid-template-columns:1fr}
   .arch{max-width:340px;margin:0 auto}
   .stats{grid-template-columns:repeat(2,1fr)}
-  .proj,.proj-alt{grid-template-columns:1fr;direction:ltr}
+  .proj{grid-template-columns:1fr}
   .cap{grid-template-columns:44px 1fr;grid-template-rows:auto auto}
   .cap h3{grid-column:2}
   .cap p{grid-column:2}
@@ -495,7 +467,7 @@ section{padding:clamp(84px,11vw,150px) 0}
 /* ═══════════ REDUCED MOTION ═══════════ */
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .grain,.ticker-track,.gauge-ring::after,.scroll-cue i,.hero-pill .dot{animation:none!important}
+  .grain,.ticker-track,.scroll-cue i,.hero-pill .dot{animation:none!important}
   .hn-word{animation:none;transform:none}
   .rv{opacity:1;transform:none;transition:none}
   .mock-chart .b{animation:none}
