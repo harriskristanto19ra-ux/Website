@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Harris Kristanto — Case Studies</title>
+<meta name="description" content="Case studies by Harris Kristanto (林壯熊) — a non-conformance reporting system, an education-outreach slideshow, and an AI music experiment." />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23161310'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-style='italic' fill='%23e8dfcd' text-anchor='middle'%3EHK%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="projects.css" />
+</head>
+<body class="page-projects">
+
+<a class="skip" href="#case-1" data-zh="跳至內容">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ═══════════ NAV ═══════════ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo" aria-label="Harris Kristanto — home">
+      <span class="logo-mark">HK</span><span class="logo-c">©</span>
+      <span class="logo-cn">林壯熊</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html"><span class="idx">←</span><span data-zh="首頁">Home</span></a>
+      <a href="#case-1"><span class="idx">01</span><span data-zh="儀表板">Dashboard</span></a>
+      <a href="#case-2"><span class="idx">02</span><span data-zh="教育推廣">Outreach</span></a>
+      <a href="#case-3"><span class="idx">03</span><span data-zh="音樂">Music</span></a>
+    </nav>
+    <div class="nav-right">
+      <button type="button" class="btn-lang" id="lang-toggle" aria-label="切換為繁體中文">中文</button>
+      <a href="#contact" class="btn-cta" data-zh="與我聯絡">Get in touch</a>
+    </div>
+  </div>
+</header>
+
+<!-- ═══════════ PAGE HEADER ═══════════ -->
+<section class="phead" id="top">
+  <div class="wrap">
+    <a class="back" href="index.html"><span aria-hidden="true">←</span> <span data-zh="回到作品集">Back to portfolio</span></a>
+    <span class="sec-no" data-zh="精選作品">Selected work</span>
+    <h1 class="ph-title" data-zh="案例<em>研究</em>">Case <em>studies</em></h1>
+    <p class="ph-sub" data-zh="三個深入的作品——我持續打磨的報表系統、一份教育推廣簡報，以及一個 AI 音樂實驗。">Three builds in depth — the reporting system I keep refining, an education-outreach slideshow, and an AI music experiment.</p>
+  </div>
+</section>
+
+<main>
+<!-- ═══════════ CASE 1 ═══════════ -->
+<section class="case" id="case-1">
+  <div class="wrap">
+    <div class="case-head rv">
+      <span class="sec-no">(01) <span data-zh="代表作">Flagship build</span></span>
+      <h2 class="sec-title" data-zh="不良品報表，<em>自動完成</em>">Non-conformance reporting, <em>on autopilot</em></h2>
+      <p class="case-lead" data-zh="過去每週都得從物流系統匯出全廠報廢資料、再手動整理——光是複製貼上就要約兩小時，才看得出趨勢。我做了一支單頁網頁應用，匯入一次就完成。">Every week, scrap data from across the plant had to be pulled from the logistics system and shaped by hand — about two hours of copy-paste before anyone could read a trend. I built a single-page app that does it in one import.</p>
+    </div>
+
+    <div class="fromto rv">
+      <div class="ft-cell">
+        <div class="k" data-zh="導入前">Before</div>
+        <div class="v">2<span class="ft-unit" data-zh="小時">hrs</span></div>
+        <div class="note" data-zh="人工複製貼上">Manual copy-paste</div>
+      </div>
+      <div class="ft-arrow">
+        <span class="glyph" aria-hidden="true">→</span>
+        <span class="pct" data-zh="減少 96% 工時">96% less time</span>
+      </div>
+      <div class="ft-cell to">
+        <div class="k" data-zh="導入後">After</div>
+        <div class="v">&lt;5<span class="ft-unit" data-zh="分鐘">min</span></div>
+        <div class="note" data-zh="一次 Excel 匯入">One Excel import</div>
+      </div>
+    </div>
+
+    <div class="case-cols">
+      <div class="rv">
+        <h3 class="case-h3" data-zh="運作方式">How it works</h3>
+        <p class="case-text" data-zh="丟入每週的 Excel 匯出檔，程式以 SheetJS 解析，再用 Chart.js 畫出每日報廢趨勢，以及依產品、部門與不良原因的前十名分析。">Drop in the weekly Excel export; the app parses it with SheetJS, then renders daily scrap trends and Top-10 breakdowns by product, department, and defect reason with Chart.js.</p>
+        <div class="tags">
+          <span>HTML SPA</span><span>JavaScript</span><span>Chart.js</span><span>SheetJS</span><span data-zh="AI 輔助">AI-assisted</span>
+        </div>
+      </div>
+      <div class="rv">
+        <h3 class="case-h3" data-zh="儀表板內容">On the dashboard</h3>
+        <ul class="specs">
+          <li data-zh="每日報廢趨勢（金額與數量）">Daily scrap trend, by cost and quantity</li>
+          <li data-zh="報廢金額前十名產品">Top-10 products by scrap value</li>
+          <li data-zh="依部門分析">Breakdown by department</li>
+          <li data-zh="依不良原因分析">Breakdown by defect reason</li>
+          <li data-zh="四項摘要 KPI 一目了然">Four summary KPIs at a glance</li>
+          <li data-zh="可切換語言與篩選條件">Switchable language and filters</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="shots rv">
+      <figure>
+        <img class="zoom" loading="lazy" src="assets/projects/non-conform-dashboard.png" alt="The non-conformance dashboard"
+             data-cap="The dashboard, built from one Excel import" data-cap-zh="由一次 Excel 匯入生成的儀表板" />
+        <figcaption data-zh="由一次 Excel 匯入生成的儀表板">The dashboard, built from one Excel import</figcaption>
+      </figure>
+      <figure>
+        <img class="zoom" loading="lazy" src="assets/projects/non-conform-excel.png" alt="The raw weekly export from the logistics system"
+             data-cap="The raw weekly export from the logistics system" data-cap-zh="物流系統每週原始匯出檔" />
+        <figcaption data-zh="物流系統每週原始匯出檔">The raw weekly export from the logistics system</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CASE 2 ═══════════ -->
+<section class="case alt" id="case-2">
+  <div class="wrap">
+    <div class="case-head rv">
+      <span class="sec-no">(02) <span data-zh="推廣">Outreach</span></span>
+      <h2 class="sec-title" data-zh="僑委會<em>教育推廣</em>">OCAC <em>education promotion</em></h2>
+      <p class="case-lead" data-zh="為僑務委員會（OCAC）製作的圖片簡報，用來推廣僑界教育計畫。以清楚的視覺帶觀眾快速認識就學管道與文化資源——畫面適合螢幕呈現，也方便現場簡報。">A picture-led slideshow promoting overseas-community education programs for the OCAC. It walks an audience through study pathways and cultural resources at a glance — built to read clearly on screen and present easily in person.</p>
+    </div>
+
+    <div class="show rv" id="ocac">
+      <div class="stage">
+        <div class="slide on"><img class="zoom" loading="lazy" src="assets/projects/ocac-1.jpg" alt="OCAC outreach event, slide 1" data-cap="OCAC promotion — slide 1" data-cap-zh="僑委會推廣 — 第 1 張" /></div>
+        <div class="slide"><img class="zoom" loading="lazy" src="assets/projects/ocac-2.jpg" alt="OCAC outreach event, slide 2" data-cap="OCAC promotion — slide 2" data-cap-zh="僑委會推廣 — 第 2 張" /></div>
+        <div class="slide"><img class="zoom" loading="lazy" src="assets/projects/ocac-3.jpg" alt="OCAC outreach event, slide 3" data-cap="OCAC promotion — slide 3" data-cap-zh="僑委會推廣 — 第 3 張" /></div>
+      </div>
+      <button class="arw l" type="button" aria-label="Previous slide">‹</button>
+      <button class="arw r" type="button" aria-label="Next slide">›</button>
+      <div class="dots" aria-label="Slides"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CASE 3 ═══════════ -->
+<section class="case" id="case-3">
+  <div class="wrap">
+    <div class="case-head rv">
+      <span class="sec-no">(03) <span data-zh="實驗">Experiment</span></span>
+      <h2 class="sec-title" data-zh="用 Suno <em>製作音樂</em>">Music, <em>made with Suno</em></h2>
+      <p class="case-lead" data-zh="用 Suno AI 生成原創音樂的實驗。這是其中一首，直接從 YouTube 預覽。">An experiment in generating original tracks with Suno AI. Here's one, previewed straight from YouTube.</p>
+    </div>
+
+    <div class="vid rv">
+      <iframe src="https://www.youtube-nocookie.com/embed/4ILfhN7w7qg" title="Suno AI music preview" loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <div class="btn-row rv">
+      <a class="btn-ghost" href="https://www.youtube.com/watch?v=4ILfhN7w7qg" target="_blank" rel="noopener"
+         data-zh="在 YouTube 觀看 ↗">Watch on YouTube ↗</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ═══════════ CONTACT ═══════════ -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2 class="contact-title rv" data-zh="想看實際運作？<em>聊聊吧。</em>">Want to see one running?<br /><em>Let's talk.</em></h2>
+    <p class="contact-sub rv" data-zh="正在尋找資訊科技與軟體開發的職缺，現居台灣台中。">Open to information technology and software development roles. Based in Taichung, Taiwan.</p>
+    <div class="cta-row rv">
+      <a class="cta primary" href="mailto:harriskristanto19ra@gmail.com" data-zh="寄信給我">Email me</a>
+      <a class="cta ghost" href="index.html" data-zh="← 回到完整作品集">← Back to the full portfolio</a>
+    </div>
+    <p class="contact-small rv">harriskristanto19ra@gmail.com</p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span>© <span id="yr"></span> Harris Kristanto · 林壯熊</span>
+    <span data-zh="純手工打造。">Built from scratch.</span>
+  </div>
+</footer>
+
+<button class="totop" id="totop" type="button" aria-label="Back to top">↑</button>
+
+<!-- ═══════════ LIGHTBOX ═══════════ -->
+<div class="lb" id="lb" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="lb-btn lb-close" type="button" aria-label="Close">×</button>
+  <button class="lb-btn lb-prev" type="button" aria-label="Previous image">‹</button>
+  <button class="lb-btn lb-next" type="button" aria-label="Next image">›</button>
+  <figure><img id="lb-img" src="" alt="" /><figcaption id="lb-cap"></figcaption></figure>
+</div>
+
+<script src="script.js"></script>
+<script src="projects.js"></script>
+</body>
+</html>

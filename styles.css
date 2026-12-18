@@ -287,6 +287,16 @@ section{padding:clamp(84px,11vw,150px) 0}
 .rv.in .mock-chart .b{animation-play-state:running}
 @keyframes grow{from{height:6%}}
 
+/* link to the case-studies page */
+.btn-row{display:flex;justify-content:center;margin-top:28px}
+.work-more{justify-content:flex-end;margin-top:clamp(28px,4vw,44px)}
+.btn-ghost{
+  font-size:13px;font-weight:700;border:1px solid var(--ink);border-radius:999px;
+  padding:13px 26px;transition:background .25s,color .25s,transform .25s var(--ease);
+}
+.btn-ghost:hover{background:var(--ink);color:var(--cream);transform:translateY(-2px)}
+
+
 /* ═══════════ MANIFESTO ═══════════ */
 .manifesto{background:var(--bg)}
 .manifesto-grid{
